@@ -10,6 +10,10 @@ Ask in plain words, and the model turns the request into filters, calls the tool
 >
 > **Claude:** calls `search_vacancies` with `keywords: ["react"], remote_only: true, levels: ["junior", "middle"], exclude: ["php"], published_within_days: 7`, then `get_vacancy` for the best matches, and replies with a short list and links.
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Claude Desktop searching DOU vacancies through the job-radar MCP server" width="720">
+</p>
+
 Stack: TypeScript, Node.js, `@modelcontextprotocol/sdk`, zod, Jest.
 
 ## Tools
